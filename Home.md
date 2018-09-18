@@ -12,4 +12,8 @@ Typically the only thing that stands in the way of this is the different style o
 * When you host your wiki i.e on github you want to use relative links between your docs: `[About](./docs/about)`
 * But your static generator might want it to be absolute like `[About](/docs/about)` or use .md ending `[About](/docs/about.md) `
 
-[About](/about)
+| Type | Link | Github wiki | MkDocs | GitBook |
+| ---- | ---- |:-----------:|:------:|:-------:|
+| Absolute | [About](/about) | X | V | X |
+| Relative | [About](./about) | V | X | X |
+| .md | [About](./about.md) | V | X | V |
