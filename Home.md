@@ -1,10 +1,11 @@
-Welcome to the markdown-link-manager wiki!
-
+# Welcome to the markdown-link-manager wiki!
+[gb]: https://toolchain.gitbook.com/
+[mkd]: https://www.mkdocs.org/
 Ironically this wiki is only for testing purpose.
 
 Since the lib I am building is solving the issue of:
 
-You want to host a set of markdown docs as a wiki and additionally want to use a static generator like github or mkdocs to create a different presentation of the documentation.
+You want to host a set of markdown docs as a wiki and additionally want to use a static generator like [GitBook][gb] or [MkDocs][mkd] to create a different presentation of the documentation.
 
 Typically the only thing that stands in the way of this is the different style of the links required.
 
