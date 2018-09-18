@@ -1,4 +1,4 @@
-# Welcome to the markdown-link-manager wiki!
+# markdown-link-manager wiki
 [gb]: https://toolchain.gitbook.com/
 [mkd]: https://www.mkdocs.org/
 Ironically this wiki is only for testing purpose.
