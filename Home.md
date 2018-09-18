@@ -16,4 +16,4 @@ Typically the only thing that stands in the way of this is the different style o
 | ---- | ---- |:-----------:|:------:|:-------:|
 | Absolute | [About](/about) | X | V | X |
 | Relative | [About](./about) | V | X | X |
-| .md | [About](./about.md) | V | X | V |
+| .md | [About](./about.md) | X | X | V |
